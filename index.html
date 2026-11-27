@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creatività Calçados | Conforto, Estilo e Versatilidade</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- CSS Externo -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Barra Superior -->
+  <div class="top-bar">
+    <span>✨ Conforto para muitas horas • O básico bem escolhido rende mais • Envio via WhatsApp</span>
+  </div>
+
+  <!-- Cabeçalho -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir Menu">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <!-- Logo Creatività Calçados (C duplo entrelaçado + tipografia) -->
+      <a href="#inicio" class="brand-logo" aria-label="Creatività Calçados">
+        <svg class="logo-cc" viewBox="0 0 84 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Primeiro C (Preto) -->
+          <path
+            d="M47 16C43.5 12.5 38.8 11 33.5 11C21.5 11 13 20.2 13 33C13 45.8 21.5 55 33.5 55C38.8 55 43.5 53.3 47 49.8"
+            stroke="#1A1817"
+            stroke-width="4.4"
+            stroke-linecap="butt"
+          />
+          <path d="M47 11V18" stroke="#1A1817" stroke-width="3.2" />
+          <path d="M47 48V55" stroke="#1A1817" stroke-width="3.2" />
+
+          <!-- Segundo C (Caramelo / Bronze) -->
+          <path
+            d="M66 28C62.5 24.5 57.8 23 52.5 23C40.5 23 32 32.2 32 45C32 57.8 40.5 67 52.5 67C57.8 67 62.5 65.3 66 61.8"
+            stroke="#9E7652"
+            stroke-width="4.6"
+            stroke-linecap="butt"
+          />
+          <path d="M66 23V30" stroke="#9E7652" stroke-width="3.4" />
+          <path d="M66 60V67" stroke="#9E7652" stroke-width="3.4" />
+        </svg>
+
+        <div class="logo-text">
+          <span class="logo-title">creatività</span>
+          <div class="logo-sub-wrap">
+            <span class="logo-line"></span>
+            <span class="logo-subtitle">CALÇADOS</span>
+            <span class="logo-line"></span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Navegação -->
+      <nav class="nav-links" id="navLinks">
+        <a href="#inicio">Início</a>
+        <a href="#loja" data-filter-link="todos">Loja</a>
+        <a href="#loja" data-filter-link="sandalias">Sandálias</a>
+        <a href="#loja" data-filter-link="tenis">Tênis</a>
+        <a href="#loja" data-filter-link="loafers">Loafers & Flats</a>
+        <a href="#dicas">Dicas de Estilo</a>
+        <a href="#contatos">Contatos</a>
+      </nav>
+
+      <!-- Ações -->
+      <div class="header-actions">
+        <button class="icon-btn" id="searchToggleBtn" aria-label="Buscar calçados">
+          <i data-lucide="search"></i>
+        </button>
+        <button class="icon-btn cart-btn" id="openCartBtn" aria-label="Abrir Sacola">
+          <i data-lucide="shopping-bag"></i>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Busca Expansível -->
+    <div class="search-bar-wrapper" id="searchBarWrapper">
+      <div class="container search-bar-inner">
+        <i data-lucide="search"></i>
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Buscar por sandália, tênis casual, loafer, salto bloco, numeração..."
+        />
+        <button id="closeSearchBtn" aria-label="Fechar busca">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero" id="inicio">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <span class="hero-tag">CREATIVITÀ CALÇADOS</span>
+      <h1>O calçado certo faz diferença no seu look e na sua rotina.</h1>
+      <p>
+        Monte looks versáteis sem complicar. Calçados pensados para unir conforto para
+        muitas horas, estabilidade e elegância do dia a dia às ocasiões especiais.
+      </p>
+      <div class="hero-buttons">
+        <a href="#loja" class="btn btn-primary">Ver Loja Completa</a>
+        <a href="#contatos" class="btn btn-outline-dark">Falar no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categorias Rápidas -->
+  <section class="categories-section">
+    <div class="container">
+      <div class="categories-grid">
+        <div class="category-card" data-category-jump="sandalias">
+          <img
+            src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=800&q=80"
+            alt="Sandálias Creatività"
+          />
+          <div class="category-card-overlay">
+            <span>LEVEZA & ELEGÂNCIA</span>
+            <h3>Sandálias & Salto Bloco</h3>
+            <span class="cat-link">Explorar <i data-lucide="arrow-right"></i></span>
+          </div>
+        </div>
+
+        <div class="category-card" data-category-jump="tenis">
+          <img
+            src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=800&q=80"
+            alt="Tênis Casuais Creatività"
+          />
+          <div class="category-card-overlay">
+            <span>ROTINA & CONFORTO</span>
+            <h3>Tênis Casuais</h3>
+            <span class="cat-link">Explorar <i data-lucide="arrow-right"></i></span>
+          </div>
+        </div>
+
+        <div class="category-card" data-category-jump="loafers">
+          <img
+            src="https://images.unsplash.com/photo-1535043934128-cf0b28d52f95?auto=format&fit=crop&w=800&q=80"
+            alt="Loafers e Flats Creatività"
+          />
+          <div class="category-card-overlay">
+            <span>BÁSICO QUE RENDE</span>
+            <h3>Loafers & Flats</h3>
+            <span class="cat-link">Explorar <i data-lucide="arrow-right"></i></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Loja / Vitrine -->
+  <section class="shop-section" id="loja">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">LOJA CREATIVITÀ</span>
+        <h2>Escolha Seu Calçado</h2>
+        <p>Selecione a numeração (34 ao 39), adicione à sacola e envie seu pedido direto para o WhatsApp da loja.</p>
+      </div>
+
+      <!-- Filtros -->
+      <div class="shop-controls">
+        <div class="filter-tabs" id="categoryTabs">
+          <button class="tab-btn active" data-category="todos">Todos</button>
+          <button class="tab-btn" data-category="sandalias">Sandálias</button>
+          <button class="tab-btn" data-category="tenis">Tênis</button>
+          <button class="tab-btn" data-category="loafers">Loafers & Flats</button>
+        </div>
+
+        <div class="color-filter">
+          <label for="toneSelect">Tonalidade:</label>
+          <select id="toneSelect">
+            <option value="todos">Todas as Cores</option>
+            <option value="Caramelo & Café">Caramelo & Café</option>
+            <option value="Off-White & Bege">Off-White & Bege</option>
+            <option value="Preto & Neutros">Preto & Neutros</option>
+            <option value="Pastel & Dourado">Pastel & Dourado</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Grid de Produtos -->
+      <div class="products-grid" id="productsGrid">
+        <!-- Renderizado via script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Dicas de Estilo & Conforto -->
+  <section class="tips-section" id="dicas">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">CREATIVITÀ ESTILO</span>
+        <h2>Dicas para Montar Looks Versáteis</h2>
+        <p>Como escolher o modelo ideal para acompanhar seu dia inteiro sem abrir mão do estilo.</p>
+      </div>
+
+      <div class="tips-grid">
+        <div class="tip-card">
+          <span class="tip-num">01</span>
+          <h3>O básico bem escolhido rende mais</h3>
+          <p>Modelos neutros e atemporais funcionam em diferentes momentos e facilitam a montagem de looks durante a semana.</p>
+        </div>
+
+        <div class="tip-card">
+          <span class="tip-num">02</span>
+          <h3>Conforto para muitas horas</h3>
+          <p>Ajuste firme e estabilidade fazem toda a diferença quando o calçado vai acompanhar um dia inteiro de compromissos.</p>
+        </div>
+
+        <div class="tip-card">
+          <span class="tip-num">03</span>
+          <h3>Destaque sem complicar</h3>
+          <p>Use o calçado como ponto de equilíbrio ou destaque combinado com alfaiataria, jeans ou produções casuais.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contatos, WhatsApp, Instagram e Localização -->
+  <section class="contact-section" id="contatos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">ATENDIMENTO CREATIVITÀ</span>
+        <h2>Contatos, Instagram & Localização</h2>
+        <p>Tire dúvidas sobre numeração, peça fotos reais no WhatsApp, acompanhe nossas dicas no Instagram ou visite nossa loja.</p>
+      </div>
+
+      <div class="contact-cards-grid">
+        <!-- WhatsApp -->
+        <div class="contact-card">
+          <div class="contact-icon whatsapp-icon">
+            <i data-lucide="message-circle"></i>
+          </div>
+          <h3>WhatsApp</h3>
+          <p>Atendimento direto para provar numerações, consultar entregas e fazer seu pedido.</p>
+          <span class="contact-detail">(11) 99999-6666</span>
+          <a
+            href="https://wa.me/5511999996666?text=Ol%C3%A1%20Creativit%C3%A0%20Cal%C3%A7ados!%20Vim%20pelo%20site%20e%20gostaria%20de%20atendimento."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-whatsapp full-width"
+          >
+            Chamar no WhatsApp
+          </a>
+        </div>
+
+        <!-- Instagram -->
+        <div class="contact-card">
+          <div class="contact-icon insta-icon">
+            <i data-lucide="instagram"></i>
+          </div>
+          <h3>Instagram</h3>
+          <p>Veja inspirações de looks, lançamentos da semana e dicas de conforto e estilo.</p>
+          <span class="contact-detail">@creativitacalcados</span>
+          <a
+            href="https://instagram.com/creativitacalcados"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-insta full-width"
+          >
+            Seguir no Instagram
+          </a>
+        </div>
+
+        <!-- Localização -->
+        <div class="contact-card">
+          <div class="contact-icon location-icon">
+            <i data-lucide="map-pin"></i>
+          </div>
+          <h3>Localização</h3>
+          <p>Rua do Comércio, 780 — Centro<br />Seg a Sex: 09h às 19h • Sáb: 09h às 16h</p>
+          <span class="contact-detail">Venha experimentar pessoalmente</span>
+          <a
+            href="https://maps.google.com/?q=Centro+Sao+Paulo"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary full-width"
+          >
+            Abrir no Google Maps
+          </a>
+        </div>
+      </div>
+
+      <!-- Mapa e Formulário -->
+      <div class="map-and-form-grid">
+        <div class="map-wrapper">
+          <iframe
+            title="Localização Creatività Calçados"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-46.6450%2C-23.5550%2C-46.6280%2C-23.5420&layer=mapnik&marker=-23.5489%2C-46.6365"
+            loading="lazy"
+          ></iframe>
+        </div>
+
+        <form class="quick-contact-form" id="quickContactForm">
+          <h3>Consulte Disponibilidade</h3>
+          <p>Deixe seu nome, numeração e o modelo desejado para falar direto no WhatsApp.</p>
+
+          <div class="form-group">
+            <label for="clientName">Seu Nome</label>
+            <input type="text" id="clientName" required placeholder="Ex: Beatriz Oliveira" />
+          </div>
+
+          <div class="form-group">
+            <label for="clientSize">Numeração</label>
+            <select id="clientSize">
+              <option value="34">34</option>
+              <option value="35">35</option>
+              <option value="36">36</option>
+              <option value="37" selected>37</option>
+              <option value="38">38</option>
+              <option value="39">39</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="clientMessage">Modelo ou dúvida</label>
+            <textarea id="clientMessage" rows="3" placeholder="Ex: Gostaria de saber se têm a sandália caramelo salto bloco no 37..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary full-width">
+            Enviar pelo WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo-title">creatività</span>
+        <span class="footer-logo-sub">CALÇADOS</span>
+        <p>Calçados pensados para acompanhar sua rotina com conforto, praticidade e estilo.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Loja</h4>
+        <a href="#loja" data-filter-link="sandalias">Sandálias</a>
+        <a href="#loja" data-filter-link="tenis">Tênis Casuais</a>
+        <a href="#loja" data-filter-link="loafers">Loafers & Flats</a>
+        <a href="#dicas">Dicas de Estilo</a>
+      </div>
+
+      <div class="footer-social">
+        <h4>Canais</h4>
+        <a href="https://wa.me/5511999996666" target="_blank" rel="noopener noreferrer">
+          <i data-lucide="message-circle"></i> WhatsApp: (11) 99999-6666
+        </a>
+        <a href="https://instagram.com/creativitacalcados" target="_blank" rel="noopener noreferrer">
+          <i data-lucide="instagram"></i> @creativitacalcados
+        </a>
+        <span><i data-lucide="map-pin"></i> Rua do Comércio, 780 — Centro</span>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Creatività Calçados. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante WhatsApp -->
+  <a
+    href="https://wa.me/5511999996666?text=Ol%C3%A1%20Creativit%C3%A0%20Cal%C3%A7ados!%20Gostaria%20de%20ajuda."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-whatsapp"
+    aria-label="Falar no WhatsApp"
+  >
+    <i data-lucide="message-circle"></i>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- Drawer da Sacola -->
+  <div class="drawer-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Sacola de Compras">
+    <div class="cart-header">
+      <h3>Sua Sacola</h3>
+      <button class="icon-btn" id="closeCartBtn" aria-label="Fechar Sacola">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+
+    <div class="cart-items" id="cartItemsContainer"></div>
+
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Subtotal</span>
+        <strong id="cartTotalValue">R$ 0,00</strong>
+      </div>
+      <p class="cart-installment" id="cartInstallmentText">ou até 6x sem juros no cartão</p>
+      <button class="btn btn-whatsapp full-width" id="checkoutWhatsappBtn">
+        <i data-lucide="message-circle"></i> Finalizar Pedido pelo WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <!-- Modal de Produto -->
+  <div class="modal-backdrop" id="productModalBackdrop">
+    <div class="product-modal" id="productModal">
+      <button class="modal-close-btn" id="closeModalBtn" aria-label="Fechar">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-body" id="modalBodyContent"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toastNotification">Calçado adicionado à sacola!</div>
+
+  <!-- JS Externo -->
+  <script src="script.js"></script>
+</body>
+</html>
